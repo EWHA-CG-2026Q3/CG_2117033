@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Mat_S15_SG_Flow
-  m_Shader: {fileID: -6465566751694194690, guid: 33a0d8fd144b138429b7a45e5b5485e0, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: acfff44ff37af8d4eb8e1c5afadb4ebf, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -25,11 +25,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _MainTex1:
-        m_Texture: {fileID: 2800000, guid: fbec7a05a8fb94b49972271b430cdeeb, type: 3}
+        m_Texture: {fileID: 2800000, guid: 81b5eef70b81c894eb5b5ad2ac1792ba, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex2:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: ffc60c1f3bf0c884095029d0ab749151, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -46,16 +46,16 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Blend: 0.5
+    - _Blend: 0.71
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
-    - _Flow1: {r: 0.1, g: 0.05, b: 0, a: 0}
+    - _Flow1: {r: 0, g: 0.2, b: 0, a: 0}
     - _Flow2: {r: 0.02, g: 0.1, b: 0, a: 0}
     - _Tiling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!114 &515344312708264606
+--- !u!114 &743919739280722826
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
