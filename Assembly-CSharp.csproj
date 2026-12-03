@@ -50,20 +50,58 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\S06\S06_OpenGL_Finish.cs" />
+    <Compile Include="Assets\S13\SceneWalker.cs" />
     <Compile Include="Assets\S04\S04_NormalVisualizer.cs" />
+    <Compile Include="Assets\S10\S10_Matrix4x4_Finish.cs" />
+    <Compile Include="Assets\S10\S10_DiamondChain_Finish.cs" />
+    <Compile Include="Assets\Mid\BowlMesh.cs" />
     <Compile Include="Assets\S04\S04_Diamond.cs" />
+    <Compile Include="Assets\S11\PyramidMesh.cs" />
     <Compile Include="Assets\S08\S08_BuiltinCompare.cs" />
+    <Compile Include="Assets\Mid\YarnBallMesh.cs" />
+    <Compile Include="Assets\S10\S10_LocalToWorldMatrixPrinter.cs" />
+    <Compile Include="Assets\S04\Tetrahedron.cs" />
     <Compile Include="Assets\S05\S05_MyMeshRenderer.cs" />
+    <Compile Include="Assets\S11\S11_VirtualCamera_Finish.cs" />
+    <Compile Include="Assets\Mid\WaterDiscMesh.cs" />
     <Compile Include="Assets\S08\DiamondMesh.cs" />
+    <Compile Include="Assets\Mid\YarnRoll_Matrix.cs" />
     <Compile Include="Assets\S08\S08_DirectTransform.cs" />
+    <Compile Include="Assets\S10\DiamondMesh_Rewinded.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
+    <Compile Include="Assets\S23\S23_BilinearPatch_Finish.cs" />
+    <Compile Include="Assets\S09\S09_Shear.cs" />
     <Compile Include="Assets\S03\S03_CustomPolygon.cs" />
+    <Compile Include="Assets\S12\S12_VirtualCamera_Finish.cs" />
     <Compile Include="Assets\S06\S06_SoftwareRasterizer_Finish.cs" />
     <Compile Include="Assets\S07\S07_Clipping.cs" />
+    <Compile Include="Assets\Mid\CylinderMesh.cs" />
     <Compile Include="Assets\S07\S07_DepthTest2.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets\S20\S20_ToonShading\S20_ToonOutline_Finish.shader" />
+    <None Include="Assets\S20\S20_ToonShading\S20_Toon_Finish.shader" />
+    <None Include="Assets\S20\S20_ToonShading\S20_Outline_Finish.shader" />
+    <None Include="Assets\S16\S16_MyShader.shader" />
     <None Include="Assets\S06\S06_OpenGL_Shader.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep1_Color.shader" />
+    <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Rim_Finish.shader" />
+    <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_VertexColor_Finish.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep5_Ambient.shader" />
+    <None Include="Assets\S17\S17_MyTexture.shader" />
+    <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Water_Finish.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep3_LightDirection.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep8_Reflect.shader" />
+    <None Include="Assets\S23\S23_ToonOutlineVC.shader" />
+    <None Include="Assets\S16\S16_MyCoal_Finish.shader" />
+    <None Include="Assets\S20\S20_MyToon.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep2_Normal.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep7_View.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep6_SpecularManual.shader" />
+    <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Mirror_Finish.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep9_Specular.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep4_Diffuse.shader" />
+    <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep10_Blinn-Phong.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -1134,6 +1172,14 @@
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Recorder.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Recorder.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Splines.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Splines.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.2D.Editor.Overrides">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll</HintPath>
       <Private>False</Private>
@@ -1182,6 +1228,14 @@
       <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Bindings.OpenImageIO.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Bindings.OpenImageIO.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Recorder.Base">
+      <HintPath>Library\ScriptAssemblies\Unity.Recorder.Base.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.Core">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
       <Private>False</Private>
@@ -1206,12 +1260,20 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Recorder">
+      <HintPath>Library\ScriptAssemblies\Unity.Recorder.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Runtime">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Flow">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ProBuilder.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ProBuilder.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.TextMeshPro.Editor">
@@ -1232,6 +1294,10 @@
     </Reference>
     <Reference Include="Unity.Collections">
       <HintPath>Library\ScriptAssemblies\Unity.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ProBuilder.AddOns.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ProBuilder.AddOns.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
@@ -1282,8 +1348,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.ProBuilder.AssetIdRemapUtility">
+      <HintPath>Library\ScriptAssemblies\Unity.ProBuilder.AssetIdRemapUtility.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Runtime">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ProBuilder">
+      <HintPath>Library\ScriptAssemblies\Unity.ProBuilder.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.State">
@@ -1312,6 +1386,14 @@
     </Reference>
     <Reference Include="Unity.InputSystem">
       <HintPath>Library\ScriptAssemblies\Unity.InputSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Settings.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Settings.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Splines">
+      <HintPath>Library\ScriptAssemblies\Unity.Splines.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.UI">
