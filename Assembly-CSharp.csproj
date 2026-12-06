@@ -57,6 +57,7 @@
     <Compile Include="Assets\Mid\BowlMesh.cs" />
     <Compile Include="Assets\S04\S04_Diamond.cs" />
     <Compile Include="Assets\S11\PyramidMesh.cs" />
+    <Compile Include="Assets\S25\Trigger_OnClickPoint.cs" />
     <Compile Include="Assets\S08\S08_BuiltinCompare.cs" />
     <Compile Include="Assets\Mid\YarnBallMesh.cs" />
     <Compile Include="Assets\S10\S10_LocalToWorldMatrixPrinter.cs" />
@@ -64,6 +65,7 @@
     <Compile Include="Assets\S05\S05_MyMeshRenderer.cs" />
     <Compile Include="Assets\S11\S11_VirtualCamera_Finish.cs" />
     <Compile Include="Assets\Mid\WaterDiscMesh.cs" />
+    <Compile Include="Assets\S25\S25_Reflection_Decal_Raymarching\Actor_SpawnDecal.cs" />
     <Compile Include="Assets\S08\DiamondMesh.cs" />
     <Compile Include="Assets\Mid\YarnRoll_Matrix.cs" />
     <Compile Include="Assets\S08\S08_DirectTransform.cs" />
@@ -71,22 +73,28 @@
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\S23\S23_BilinearPatch_Finish.cs" />
     <Compile Include="Assets\S09\S09_Shear.cs" />
+    <Compile Include="Assets\S25\S25_Reflection_Decal_Raymarching\Trigger_OnDragSurface.cs" />
     <Compile Include="Assets\S03\S03_CustomPolygon.cs" />
     <Compile Include="Assets\S12\S12_VirtualCamera_Finish.cs" />
+    <Compile Include="Assets\S25\Actor_SetImpactProperty.cs" />
     <Compile Include="Assets\S06\S06_SoftwareRasterizer_Finish.cs" />
     <Compile Include="Assets\S07\S07_Clipping.cs" />
+    <Compile Include="Assets\S25\S25_Reflection_Decal_Raymarching\Trigger_OnClickSurface.cs" />
     <Compile Include="Assets\Mid\CylinderMesh.cs" />
     <Compile Include="Assets\S07\S07_DepthTest2.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\S20\S20_ToonShading\S20_ToonOutline_Finish.shader" />
+    <None Include="Assets\S25\S25_Reflection_Decal_Raymarching\S25_Raymarch.shader" />
     <None Include="Assets\S20\S20_ToonShading\S20_Toon_Finish.shader" />
     <None Include="Assets\S20\S20_ToonShading\S20_Outline_Finish.shader" />
     <None Include="Assets\S16\S16_MyShader.shader" />
     <None Include="Assets\S06\S06_OpenGL_Shader.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep1_Color.shader" />
+    <None Include="Assets\S25\S25_Reflection_Decal_Raymarching\S25_Raymarch_MergeTwoSpheres.shader" />
     <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Rim_Finish.shader" />
     <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_VertexColor_Finish.shader" />
+    <None Include="Assets\S25\S25_Reflection_Decal_Raymarching\S25_Raymarch_Cloud.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep5_Ambient.shader" />
     <None Include="Assets\S17\S17_MyTexture.shader" />
     <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Water_Finish.shader" />
@@ -98,6 +106,7 @@
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep2_Normal.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep7_View.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep6_SpecularManual.shader" />
+    <None Include="Assets\S25\S25_Reflection_Decal_Raymarching\S25_ScreenSpaceReflection.shader" />
     <None Include="Assets\S20\S20_Mirror_Rim_VertexColor_Flow\S20_Mirror_Finish.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep9_Specular.shader" />
     <None Include="Assets\S20\S20_Phong_Steps\S20_PhongStep4_Diffuse.shader" />
@@ -1140,6 +1149,10 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.23f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.VisualEffectGraph.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualEffectGraph.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
       <Private>False</Private>
@@ -1310,6 +1323,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.State.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualEffectGraph.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualEffectGraph.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Mathematics">
